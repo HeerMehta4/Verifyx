@@ -145,4 +145,3 @@ Public Verification Portal
 Authenticity + Provenance
 ```
 
-# Verifyx
